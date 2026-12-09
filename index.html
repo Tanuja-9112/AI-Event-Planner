@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Event Planner</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+        <h2>AI Event Planner</h2>
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="#eventForm">Plan Event</a></li>
+            <li><a href="#results">Results</a></li>
+        </ul>
+    </nav>
+
+    <!-- HEADER -->
+    <header>
+        <h1>THE AGENT TRIO</h1>
+        <p>AI Powered Event Planner</p>
+    </header>
+
+    <main>
+        <h2>Plan Smarter. Celebrate Better!</h2>
+        <p>Three AI agents work together to organise your perfect event.</p>
+
+        <!-- EVENT FORM -->
+        <div class="card" id="eventForm">
+
+            <h2>Enter Your Event Details</h2>
+
+            <label for="event">Event Type</label>
+            <select id="event">
+                <option>College Fest</option>
+                <option>Workshop</option>
+                <option>Birthday Party</option>
+                <option>Seminar</option>
+            </select>
+
+            <label for="date">Event Date</label>
+            <input type="date" id="date">
+
+            <label for="budget">Budget (₹)</label>
+            <input type="number" id="budget" placeholder="Enter budget" min="1">
+
+            <label for="guests">Number of Guests</label>
+            <input type="number" id="guests" placeholder="Enter guests" min="1">
+
+            <!-- GENERATE BUTTON -->
+            <button type="button" id="generateBtn">
+                Generate Event Plan
+            </button>
+
+            <!-- RESET BUTTON -->
+            <button type="button" id="resetBtn">
+                Reset Form
+            </button>
+
+        </div>
+
+        <!-- AGENT RESULTS -->
+        <div id="results"></div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <h3>THE AGENT TRIO</h3>
+        <p>Smart Planning. Better Events. Happy Memories.</p>
+        <p>Powered by AI Event Planner</p>
+        <p>© 2026 AI Event Planner. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
